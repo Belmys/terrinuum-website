@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3f0e6"/>
+  <g fill="none" stroke="#172019" stroke-opacity=".18">
+    <path d="M0 90h1200M0 112h1200M0 134h1200M0 156h1200M0 178h1200M0 200h1200M0 222h1200M0 244h1200M0 266h1200M0 288h1200M0 310h1200M0 332h1200M0 354h1200M0 376h1200M0 398h1200M0 420h1200M0 442h1200M0 464h1200M0 486h1200M0 508h1200M0 530h1200"/>
+  </g>
+  <path d="M745 74c-119 34-181 135-145 233s156 143 226 76 45-181-24-190-143 64-121 145 137 132 253 89" fill="none" stroke="#bb4d2c" stroke-width="3"/>
+  <text x="78" y="102" font-family="Georgia,serif" font-style="italic" font-size="38" fill="#172019">Terrinuum</text>
+  <text x="78" y="300" font-family="Georgia,serif" font-size="94" fill="#172019">Comprendre le vivant.</text>
+  <text x="78" y="404" font-family="Georgia,serif" font-style="italic" font-size="94" fill="#bb4d2c">Modéliser ses réponses.</text>
+  <text x="82" y="538" font-family="Arial,sans-serif" font-size="25" letter-spacing="4" fill="#5f665e">ÉCOPHYSIOLOGIE · MODÉLISATION · DATA SCIENCE</text>
+</svg>

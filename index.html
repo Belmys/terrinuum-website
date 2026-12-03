@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Terrinuum relie écophysiologie végétale, modélisation mécaniste et data science pour transformer des observations complexes en connaissances robustes."
+    />
+    <meta name="theme-color" content="#f3f0e6" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Terrinuum | Science des plantes, modèles et données" />
+    <meta
+      property="og:description"
+      content="Comprendre les mécanismes du vivant, formaliser les processus et produire des analyses reproductibles."
+    />
+    <meta property="og:image" content="assets/og-card.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Terrinuum | Écophysiologie, modélisation et data science</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skipLink">Aller au contenu</a>
+
+    <header class="site-header" data-header>
+      <a class="brand" href="#top" aria-label="Terrinuum, accueil">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M7 31C16 30 21 24 21 9c8 5 13 12 13 20" />
+          <path d="M12 27c5-1 9-5 12-11M21 31c2-4 6-7 12-8" />
+        </svg>
+        <span>Terrinuum</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navigation principale">
+        <a href="#expertise" data-i18n="navExpertise">Expertise</a>
+        <a href="#method" data-i18n="navMethod">Méthode</a>
+        <a href="#research" data-i18n="navResearch">Recherche</a>
+        <a href="#about" data-i18n="navAbout">À propos</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="language-toggle" type="button" data-language aria-label="Switch to English">
+          <span data-language-current>FR</span><span aria-hidden="true"> / </span><span data-language-next>EN</span>
+        </button>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Activer le thème sombre">
+          <span data-theme-label>Clair</span>
+        </button>
+        <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-menu">
+          <span class="sr-only" data-i18n="openMenu">Ouvrir le menu</span>
+          <span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="mobile-menu" id="mobile-menu" data-mobile-menu aria-label="Navigation mobile" hidden>
+        <a href="#expertise" data-i18n="navExpertise">Expertise</a>
+        <a href="#method" data-i18n="navMethod">Méthode</a>
+        <a href="#research" data-i18n="navResearch">Recherche</a>
+        <a href="#about" data-i18n="navAbout">À propos</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <canvas class="response-field" data-response-field aria-hidden="true"></canvas>
+        <div class="hero-grid page-shell">
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="heroEyebrow">ÉCOPHYSIOLOGIE · MODÉLISATION · DATA SCIENCE</p>
+            <h1 id="hero-title">
+              <span data-i18n="heroTitleLead">Comprendre le vivant.</span>
+              <em data-i18n="heroTitleAccent">Modéliser ses réponses.</em>
+            </h1>
+            <p class="hero-intro" data-i18n="heroIntro">
+              Terrinuum transforme des observations biologiques complexes en modèles explicites, analyses robustes et connaissances actionnables.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#expertise" data-i18n="heroPrimary">Explorer l’expertise</a>
+              <a class="text-link" href="#contact" data-i18n="heroSecondary">Discuter d’une collaboration</a>
+            </div>
+          </div>
+          <div class="field-note" aria-hidden="true">
+            <span data-i18n="fieldLabel">CHAMP DE RÉPONSE · DÉPLACER LE POINTEUR</span>
+            <span data-field-time>t = 000.0 s</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="process-strip" aria-label="Démarche scientifique">
+        <div class="page-shell process-grid">
+          <p class="strip-label" data-i18n="processLabel">DE L’OBSERVATION À LA PRÉDICTION</p>
+          <ol>
+            <li><span>01</span><strong data-i18n="processMeasure">Mesurer</strong></li>
+            <li><span>02</span><strong data-i18n="processFormalize">Formaliser</strong></li>
+            <li><span>03</span><strong data-i18n="processEstimate">Estimer</strong></li>
+            <li><span>04</span><strong data-i18n="processPredict">Prédire</strong></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section expertise" id="expertise" aria-labelledby="expertise-title">
+        <div class="page-shell">
+          <div class="section-heading reveal">
+            <p class="section-index" data-i18n="expertiseIndex">01 · EXPERTISE</p>
+            <div>
+              <h2 id="expertise-title" data-i18n="expertiseTitle">Relier mécanismes, données et décisions</h2>
+              <p data-i18n="expertiseIntro">
+                Une approche intégrée pour étudier les réponses des plantes, éprouver les hypothèses et produire des outils scientifiques durables.
+              </p>
+            </div>
+          </div>
+
+          <div class="expertise-grid">
+            <article class="expertise-card reveal">
+              <p class="card-code">MEC</p>
+              <h3 data-i18n="expertiseMechanisticTitle">Modélisation mécaniste</h3>
+              <p data-i18n="expertiseMechanisticText">
+                Formalisation des processus biologiques, modèles dynamiques, systèmes d’équations et analyse des interactions entre échelles.
+              </p>
+            </article>
+            <article class="expertise-card reveal">
+              <p class="card-code">DAT</p>
+              <h3 data-i18n="expertiseDataTitle">Statistiques et data science</h3>
+              <p data-i18n="expertiseDataText">
+                Inférence, calibration, quantification des incertitudes, validation et pipelines reproductibles pour données expérimentales.
+              </p>
+            </article>
+            <article class="expertise-card reveal">
+              <p class="card-code">EXP</p>
+              <h3 data-i18n="expertiseExperimentTitle">Stratégie expérimentale</h3>
+              <p data-i18n="expertiseExperimentText">
+                Alignement entre question scientifique, protocole, variables observables et capacité du modèle à discriminer les hypothèses.
+              </p>
+            </article>
+            <article class="expertise-card reveal">
+              <p class="card-code">DEV</p>
+              <h3 data-i18n="expertiseSoftwareTitle">Logiciels scientifiques</h3>
+              <p data-i18n="expertiseSoftwareText">
+                Conception d’outils transparents, testables et maintenables, de l’exploration des données à la simulation et la visualisation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section method" id="method" aria-labelledby="method-title">
+        <div class="page-shell">
+          <div class="section-heading reveal">
+            <p class="section-index" data-i18n="methodIndex">02 · MÉTHODE</p>
+            <div>
+              <h2 id="method-title" data-i18n="methodTitle">La rigueur avant la complexité</h2>
+              <p data-i18n="methodIntro">
+                Chaque projet commence par une question précise et se termine par un résultat interprétable, documenté et réutilisable.
+              </p>
+            </div>
+          </div>
+
+          <ol class="method-list">
+            <li class="reveal">
+              <span>01</span>
+              <h3 data-i18n="methodFrameTitle">Cadrer</h3>
+              <p data-i18n="methodFrameText">Définir la question, les hypothèses, les échelles pertinentes et les critères de réussite.</p>
+            </li>
+            <li class="reveal">
+              <span>02</span>
+              <h3 data-i18n="methodBuildTitle">Construire</h3>
+              <p data-i18n="methodBuildText">Choisir le niveau de mécanisme utile et expliciter les hypothèses dans une structure testable.</p>
+            </li>
+            <li class="reveal">
+              <span>03</span>
+              <h3 data-i18n="methodTestTitle">Éprouver</h3>
+              <p data-i18n="methodTestText">Confronter le modèle aux données, analyser la sensibilité et caractériser l’incertitude.</p>
+            </li>
+            <li class="reveal">
+              <span>04</span>
+              <h3 data-i18n="methodTransferTitle">Transmettre</h3>
+              <p data-i18n="methodTransferText">Livrer des résultats lisibles, du code documenté et une autonomie durable pour les équipes.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section research" id="research" aria-labelledby="research-title">
+        <div class="page-shell research-layout">
+          <div class="research-intro reveal">
+            <p class="section-index" data-i18n="researchIndex">03 · RECHERCHE</p>
+            <h2 id="research-title" data-i18n="researchTitle">Interroger les réponses des plantes dans un environnement changeant</h2>
+            <p data-i18n="researchIntro">
+              Terrinuum développe des cadres quantitatifs pour relier processus physiologiques, variabilité environnementale et dynamiques observées.
+            </p>
+          </div>
+          <div class="research-topics">
+            <article class="topic reveal">
+              <span>PHYS</span>
+              <div>
+                <h3 data-i18n="researchPhysTitle">Écophysiologie quantitative</h3>
+                <p data-i18n="researchPhysText">Représenter les mécanismes et leurs compromis pour interpréter les trajectoires biologiques.</p>
+              </div>
+            </article>
+            <article class="topic reveal">
+              <span>MOD</span>
+              <div>
+                <h3 data-i18n="researchModelTitle">Modèles multi-échelles</h3>
+                <p data-i18n="researchModelText">Relier les niveaux d’organisation sans perdre la traçabilité des hypothèses.</p>
+              </div>
+            </article>
+            <article class="topic reveal">
+              <span>UNC</span>
+              <div>
+                <h3 data-i18n="researchUncertaintyTitle">Incertitude et identifiabilité</h3>
+                <p data-i18n="researchUncertaintyText">Distinguer ce que les données permettent d’apprendre de ce qui reste indéterminé.</p>
+              </div>
+            </article>
+            <article class="topic reveal">
+              <span>REP</span>
+              <div>
+                <h3 data-i18n="researchReproTitle">Science reproductible</h3>
+                <p data-i18n="researchReproText">Structurer analyses, simulations et visualisations pour rendre les résultats vérifiables.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <div class="page-shell about-grid">
+          <div class="about-visual reveal" aria-hidden="true">
+            <svg viewBox="0 0 520 580" role="img">
+              <defs>
+                <linearGradient id="soil" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="var(--accent)" />
+                  <stop offset="1" stop-color="var(--forest)" />
+                </linearGradient>
+              </defs>
+              <path class="contour" d="M42 418C106 347 146 337 210 364s96 17 143-42 90-58 127-24" />
+              <path class="contour" d="M30 446c66-73 119-82 181-53s104 14 151-48 88-62 132-31" />
+              <path class="contour" d="M18 476c70-74 127-86 195-56s110 17 159-49 86-63 130-35" />
+              <path class="stem" d="M262 429c-2-99 12-190 69-269" />
+              <path class="leaf" d="M325 176c-66 7-108-33-116-94 67-5 112 29 116 94Z" />
+              <path class="leaf" d="M291 255c51-42 108-34 145 14-51 41-106 34-145-14Z" />
+              <circle cx="262" cy="429" r="8" fill="url(#soil)" />
+            </svg>
+          </div>
+          <div class="about-copy reveal">
+            <p class="section-index" data-i18n="aboutIndex">04 · À PROPOS</p>
+            <h2 id="about-title" data-i18n="aboutTitle">Une pratique de recherche conçue pour durer</h2>
+            <p data-i18n="aboutTextOne">
+              Terrinuum associe écophysiologie végétale, modélisation mathématique mécaniste, statistiques et développement logiciel dans une même démarche scientifique.
+            </p>
+            <p data-i18n="aboutTextTwo">
+              L’objectif n’est pas de produire le modèle le plus complexe, mais celui qui répond clairement à la question, respecte les données disponibles et reste compréhensible par les personnes qui l’utiliseront.
+            </p>
+            <ul class="principles">
+              <li data-i18n="principleOne">Hypothèses explicites</li>
+              <li data-i18n="principleTwo">Méthodes reproductibles</li>
+              <li data-i18n="principleThree">Code maintenable</li>
+              <li data-i18n="principleFour">Interprétation biologique</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="page-shell contact-grid">
+          <p class="section-index" data-i18n="contactIndex">05 · CONTACT</p>
+          <div class="contact-copy reveal">
+            <h2 id="contact-title" data-i18n="contactTitle">Une question scientifique à formaliser&nbsp;?</h2>
+            <p data-i18n="contactText">
+              Présentez le contexte, les données disponibles et la décision que votre analyse doit éclairer. Nous identifierons ensemble la prochaine étape utile.
+            </p>
+            <p class="contact-placeholder" data-contact-placeholder>
+              <span data-i18n="contactPending">Adresse de contact à connecter avant publication.</span>
+            </p>
+            <a class="button button-light" href="mailto:" data-contact-link hidden data-i18n="contactButton">Écrire à Terrinuum</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-grid">
+        <div>
+          <a class="brand brand-footer" href="#top" aria-label="Terrinuum, retour en haut">Terrinuum</a>
+          <p data-i18n="footerTagline">Science des plantes · Modèles · Données</p>
+        </div>
+        <div class="footer-meta">
+          <p>© <span data-year></span> Terrinuum</p>
+          <p data-i18n="footerRights">Tous droits réservés</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
