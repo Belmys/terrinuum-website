@@ -1,0 +1,24 @@
+TERRINUUM V3 - DEMARRAGE
+
+1. Extraire tous les fichiers du ZIP dans un dossier separe du depot GitHub.
+2. Tester docs/index.html par double-clic (aucune installation necessaire).
+3. Dans GitHub Desktop : choisir terrinuum-website, main,
+   Fetch origin / Pull origin si necessaire, puis Repository > Show in Explorer.
+4. Copier le contenu entier du ZIP extrait dans ce depot existant.
+   Accepter le remplacement des fichiers Terrinuum de la V1/V2.
+   Inclure .github et docs/.nojekyll. Ne jamais supprimer le dossier .git.
+5. GitHub Desktop : Summary "Terrinuum V3 - site trilingue",
+   Commit to main, puis Push origin.
+6. GitHub : Settings > Pages > Source "Deploy from a branch",
+   main, /docs, Save. Ne pas choisir GitHub Actions comme Source.
+7. Attendre un deploiement Pages reussi, puis cliquer Visit site.
+
+Adresse attendue :
+https://belmys.github.io/terrinuum-website/
+
+Contact : terrinuum@gmail.com
+LinkedIn : https://www.linkedin.com/company/terrinuum/
+
+Le guide PDF illustre chaque etape. Le fichier README.md fournit
+les details techniques facultatifs. Le dossier docs est deja construit.
+Pas de commande npm, paiement ou domaine personnalise necessaire.

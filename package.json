@@ -1,10 +1,12 @@
 {
   "name": "terrinuum-website",
-  "version": "1.0.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "Bilingual static website for Terrinuum, ready for GitHub Pages.",
+  "type": "module",
+  "description": "Terrinuum scientific website. Ready-to-host static pages in docs/.",
   "scripts": {
+    "build": "node scripts/build-site.mjs",
     "test": "node tests/check-site.mjs",
-    "serve": "python3 -m http.server 4173"
+    "dev": "node scripts/serve.mjs"
   }
 }
