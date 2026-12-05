@@ -1,8 +1,10 @@
 /* Terrinuum V3: optional visual extension. No dependencies or external requests.
  * Place this file in docs/. Load it once from the end of docs/script.js:
  * (() => { const s = document.createElement("script"); s.src = new URL("terrinuum-visuals.js", document.currentScript.src).href; document.head.append(s); })();
- * Optional photos: docs/assets/imagery/photographs/{soil,plant,plot,landscape,ecosystem}.jpg
- * Use the exact referenced photographs, or update their credits and descriptions below.
+ * Photos already in the published repository: docs/assets/imagery/photographs/01-soil.jpg,
+ * 02-plant.jpg, 03-plot.jpg, 04-landscape.jpg, 05-ecosystem.jpg.
+ * Source labels identify consultation references, not verified photographers or licenses.
+ * Concise captions link to a collapsible image-credits section in the footer.
  */
 (() => {
   "use strict";
@@ -17,43 +19,57 @@
   const base = new URL(".", current.src);
   const language = doc.documentElement.lang.toLowerCase().split("-")[0];
   const labels = {
-    en: { title: "Earth observation in motion", simulation: "Conceptual optical field of view and illustrative map; not live satellite data.", terrain: "Illustrative landscape", photo: "Photo", crop: "cropped to fit", pd: "Public domain", observation: "Surface observation", mapping: "Illustrative mapping" },
-    fr: { title: "L’observation de la Terre en mouvement", simulation: "Champ de visée optique et carte illustratifs : aucune donnée satellitaire en direct.", terrain: "Paysage illustratif", photo: "Photo", crop: "recadrée à l’affichage", pd: "Domaine public", observation: "Observation de surface", mapping: "Cartographie illustrative" },
-    ar: { title: "رصد الأرض أثناء الحركة", simulation: "مجال رؤية بصري وخريطة توضيحيان، وليسا بيانات أقمار صناعية مباشرة.", terrain: "مشهد طبيعي توضيحي", photo: "صورة", crop: "مقتصة للعرض", pd: "الملكية العامة", observation: "رصد السطح", mapping: "خرائط توضيحية" },
+    en: {
+      title: "Earth observation in motion", simulation: "Conceptual optical field of view and illustrative map; not live satellite data.", terrain: "Illustrative landscape", photo: "Image source", observation: "Surface observation", mapping: "Illustrative mapping",
+      creditsTitle: "Image credits",
+      creditsNotice: "The links below identify consultation sources, not verified photographer credits or licenses. Photographer and reuse rights have not been verified. Confirm authorization before public reuse. The photographs are cropped to fit the display; the original image files are unchanged.",
+      scaleNames: { soil: "Soil", plant: "Plant", plot: "Plot", landscape: "Landscape", ecosystem: "Ecosystem" },
+    },
+    fr: {
+      title: "L’observation de la Terre en mouvement", simulation: "Champ de visée optique et carte illustratifs : aucune donnée satellitaire en direct.", terrain: "Paysage illustratif", photo: "Source de l’image", observation: "Observation de surface", mapping: "Cartographie illustrative",
+      creditsTitle: "Crédits photographiques",
+      creditsNotice: "Les liens ci-dessous identifient les sources de consultation, et non des crédits d’auteur ou des licences vérifiés. Les auteurs et droits de réutilisation ne sont pas vérifiés. Confirmez les autorisations avant toute réutilisation publique. Les photographies sont recadrées à l’affichage ; les fichiers originaux restent inchangés.",
+      scaleNames: { soil: "Sol", plant: "Plante", plot: "Parcelle", landscape: "Paysage", ecosystem: "Écosystème" },
+    },
+    ar: {
+      title: "رصد الأرض أثناء الحركة", simulation: "مجال رؤية بصري وخريطة توضيحيان، وليسا بيانات أقمار صناعية مباشرة.", terrain: "مشهد طبيعي توضيحي", photo: "مصدر الصورة", observation: "رصد السطح", mapping: "خرائط توضيحية",
+      creditsTitle: "مصادر الصور وحقوقها",
+      creditsNotice: "تحدد الروابط أدناه المراجع التي عُرضت فيها الصور، ولا تمثل إثباتًا لهوية المصور أو الترخيص. لم يتم التحقق من حقوق إعادة الاستخدام أو هوية المصورين. يجب التأكد من الإذن قبل إعادة الاستخدام العلني. تُقتص الصور عند العرض، بينما تبقى الملفات الأصلية دون تغيير.",
+      scaleNames: { soil: "التربة", plant: "النبات", plot: "القطعة الزراعية", landscape: "المشهد الطبيعي", ecosystem: "النظام البيئي" },
+    },
   }[language] || null;
   if (!labels) return;
 
-  // Source pages document authorship and the stated reuse permissions.
+  // The owner supplied these image references. Verify reuse rights before publication.
+  // Source labels must not be mistaken for photographer credits or open licenses.
   const photos = {
     soil: {
-      file: "soil.jpg", author: "Jonty68", license: "PD",
-      source: "https://commons.wikimedia.org/wiki/File:Soil_horizons.JPG",
-      alt: { en: "Exposed soil profile with visible horizons", fr: "Profil de sol présentant plusieurs horizons", ar: "قطاع تربة تظهر فيه الآفاق المختلفة" },
-      position: "50% 50%",
+      file: "01-soil.jpg", sourceLabel: "Infobae / SisINTA",
+      source: "https://www.infobae.com/revista-chacra/2025/07/02/lanzan-un-mapa-digital-que-revela-los-secretos-de-los-suelos-argentinos/?outputType=amp-type",
+      alt: { en: "Exposed soil profile with a measuring rod and labelled horizons", fr: "Profil de sol avec une échelle de mesure et des horizons identifiés", ar: "قطاع تربة مع مقياس للقياس وآفاق محددة" },
+      position: "10% 50%",
     },
     plant: {
-      file: "plant.jpg", author: "Salma kyari", license: "CC0 1.0",
-      licenseUrl: "https://creativecommons.org/publicdomain/zero/1.0/",
-      source: "https://commons.wikimedia.org/wiki/File:A_maize_plant.jpg",
-      alt: { en: "Maize plant photographed in Jalingo", fr: "Plant de maïs photographié à Jalingo", ar: "نبات ذرة مصور في جالينغو" },
-      position: "50% 39%",
+      file: "02-plant.jpg", sourceLabel: "Green corn field (shared reference)",
+      source: "https://chatgpt.com/s/i_6b13763e29a48191a765d0cae9e3f70f",
+      alt: { en: "Close view of young maize plants in cultivated soil", fr: "Vue rapprochée de jeunes plants de maïs dans un sol cultivé", ar: "لقطة قريبة لنباتات الذرة الصغيرة في تربة مزروعة" },
+      position: "50% 72%",
     },
     plot: {
-      file: "plot.jpg", author: "RubiCal4", license: "CC BY-SA 4.0",
-      licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0/",
-      source: "https://commons.wikimedia.org/wiki/File:RIPE_field_trials.jpg",
-      alt: { en: "Experimental agricultural plots in a field trial", fr: "Parcelles agricoles d’un essai expérimental", ar: "قطع زراعية في تجربة حقلية" },
-      position: "50% 56%",
+      file: "03-plot.jpg", sourceLabel: "Wagga Wagga Agricultural Institute (NSW DPI)",
+      source: "https://www.dpird.nsw.gov.au/dpi/about-us/research-and-development/centres/wagga-wagga-agricultural-institute",
+      alt: { en: "Aerial view of experimental crop plots", fr: "Vue aérienne de parcelles agricoles expérimentales", ar: "صورة جوية لقطع زراعية تجريبية" },
+      position: "50% 50%",
     },
     landscape: {
-      file: "landscape.jpg", author: "USDA NRCS Montana", license: "PD",
-      source: "https://commons.wikimedia.org/wiki/File:Contour_Farming03_(27061797489).jpg",
-      alt: { en: "Aerial photograph of contour farming", fr: "Photographie aérienne de cultures suivant les courbes de niveau", ar: "صورة جوية لحقول تتبع خطوط الكنتور" },
-      position: "50% 55%",
+      file: "04-landscape.jpg", sourceLabel: "Terceira Island, Azores (shared reference)",
+      source: "https://chatgpt.com/s/i_6b137660a2f8819188d48dd6ab096d28",
+      alt: { en: "Aerial view of a mosaic of agricultural fields", fr: "Vue aérienne d’une mosaïque de parcelles agricoles", ar: "صورة جوية لفسيفساء من الحقول الزراعية" },
+      position: "50% 50%",
     },
     ecosystem: {
-      file: "ecosystem.jpg", author: "U.S. Fish and Wildlife Service", license: "PD",
-      source: "https://commons.wikimedia.org/wiki/File:Beautiful_aerial_view_of_forest_edged_river.jpg",
+      file: "05-ecosystem.jpg", sourceLabel: "Euractiv / Rapporteur",
+      source: "https://www.rapporteur.com/news/europes-conifer-trees-severely-impacted-by-climate-change-urgent-action-needed/",
       alt: { en: "Aerial photograph of a river bordered by forest", fr: "Photographie aérienne d’une rivière bordée de forêt", ar: "صورة جوية لنهر تحيط به الغابات" },
       position: "50% 50%",
     },
@@ -81,6 +97,15 @@
     .tv-orbit figcaption { color:#e5eddc; margin-top:.75rem; font-size:.82rem; line-height:1.48; }
     .tv-orbit-source { display:block; color:#d6e8c9; margin-top:.3rem; font-size:.74rem; overflow-wrap:anywhere; }
     .tv-orbit-source a,.tv-photo-credit a { color:inherit; text-decoration:underline; text-underline-offset:.15em; }
+    .tv-image-credits { margin-block-start:0; border-block-start:0; scroll-margin-top:7rem; }
+    .tv-image-credits .tv-credit-toggle { flex:none; font-size:1.25rem; font-weight:400; line-height:1; transition:transform .2s ease; }
+    .tv-image-credits[open] .tv-credit-toggle { transform:rotate(45deg); }
+    .tv-image-credits .tv-credit-list { list-style:none; margin:.85rem 0 .25rem; padding:0; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr)); gap:1rem 1.35rem; }
+    .tv-image-credits .tv-credit-list li { border-inline-start:2px solid #6b9676; padding-inline-start:.75rem; min-width:0; overflow-wrap:anywhere; scroll-margin-top:7rem; }
+    .tv-image-credits .tv-credit-list strong { display:block; color:#ecf4e9; font-size:.9rem; margin-block-end:.25rem; }
+    .tv-image-credits .tv-credit-list a { display:inline-block; font-size:.86rem; }
+    .tv-image-credits .tv-credits-note { color:#c4d4c3; line-height:1.55; }
+    @media(prefers-reduced-motion:reduce) { .tv-image-credits .tv-credit-toggle { transition:none; } }
     @keyframes tv-pass { 0% { transform:translate(-130px,2px); opacity:0; } 8% { opacity:1; } 82% { opacity:1; } 96%,100% { transform:translate(510px,-12px); opacity:0; } }
     @keyframes tv-reveal { 0%,10% { transform:scaleX(0); } 88%,100% { transform:scaleX(1); } }
     .tv-orbit[data-in-view="no"] .tv-pass,.tv-orbit[data-in-view="no"] .tv-reveal,.tv-orbit[data-document-hidden="yes"] .tv-pass,.tv-orbit[data-document-hidden="yes"] .tv-reveal { animation-play-state:paused; }
@@ -114,6 +139,61 @@
     @media print { .tv-orbit { display:none !important; } }
   `;
   doc.head.append(style);
+
+  // Keep the attribution and rights information accessible without crowding the
+  // main experience. Native details/summary is keyboard-operable in all locales.
+  function externalReference(meta) {
+    const link = doc.createElement("a");
+    link.href = meta.source;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = meta.sourceLabel;
+    return link;
+  }
+
+  function createImageCredits() {
+    const footer = doc.querySelector(".site-footer");
+    if (!footer) return null;
+    const existing = doc.getElementById("image-credits");
+    if (existing) return existing;
+
+    const details = doc.createElement("details");
+    details.id = "image-credits";
+    details.className = "privacy-details tv-image-credits";
+    const summary = doc.createElement("summary");
+    const title = doc.createElement("span");
+    title.textContent = labels.creditsTitle;
+    const toggle = doc.createElement("span");
+    toggle.className = "tv-credit-toggle";
+    toggle.textContent = "+";
+    toggle.setAttribute("aria-hidden", "true");
+    summary.append(title, toggle);
+
+    const body = doc.createElement("div");
+    const note = doc.createElement("p");
+    note.className = "tv-credits-note";
+    note.textContent = labels.creditsNotice;
+    const list = doc.createElement("ul");
+    list.className = "tv-credit-list";
+    for (const [key, meta] of Object.entries(photos)) {
+      const item = doc.createElement("li");
+      item.id = `image-credit-${key}`;
+      const name = doc.createElement("strong");
+      name.textContent = labels.scaleNames[key];
+      item.append(name, externalReference(meta));
+      list.append(item);
+    }
+    body.append(note, list);
+    details.append(summary, body);
+    const bottom = footer.querySelector(".footer-bottom");
+    if (bottom) bottom.before(details);
+    else footer.append(details);
+    if (window.location.hash === "#image-credits" || window.location.hash.startsWith("#image-credit-")) {
+      details.open = true;
+    }
+    return details;
+  }
+  const imageCredits = createImageCredits();
 
   const figure = doc.createElement("figure");
   figure.className = "tv-orbit";
@@ -199,25 +279,19 @@
   doc.addEventListener("visibilitychange", updateVisibility);
   updateVisibility();
 
-  function credit(element, meta) {
-    element.textContent = `${labels.photo}: `;
-    const source = doc.createElement("a");
-    source.href = meta.source;
-    source.target = "_blank";
-    source.rel = "noopener noreferrer";
-    source.textContent = meta.author;
-    element.append(source, " · ");
-    if (meta.licenseUrl) {
-      const license = doc.createElement("a");
-      license.href = meta.licenseUrl;
-      license.target = "_blank";
-      license.rel = "noopener noreferrer";
-      license.textContent = meta.license;
-      element.append(license);
-    } else {
-      element.append(meta.license === "PD" ? labels.pd : meta.license);
+  function credit(element, key, meta) {
+    element.textContent = "";
+    if (!imageCredits) {
+      // Defensive fallback for future templates without a footer.
+      element.append(externalReference(meta), ` · ${labels.creditsNotice}`);
+      return;
     }
-    element.append(` · ${labels.crop}`);
+    const source = doc.createElement("a");
+    source.href = `#image-credit-${key}`;
+    source.textContent = labels.photo;
+    source.setAttribute("aria-label", `${labels.photo}: ${labels.scaleNames[key]}`);
+    source.addEventListener("click", () => { imageCredits.open = true; });
+    element.append(source);
   }
 
   function showPhoto(key, meta, url) {
@@ -241,7 +315,7 @@
       image.src = url;
       const text = doc.createElement("div");
       text.className = "tv-photo-credit";
-      credit(text, meta);
+      credit(text, key, meta);
       visual.prepend(image);
       visual.append(text);
       visual.classList.add("tv-photo-ready");
@@ -250,7 +324,7 @@
       terrain.src = url;
       terrain.alt = meta.alt[language] || meta.alt.en;
       terrain.style.objectPosition = meta.position;
-      credit(terrainCredit, meta);
+      credit(terrainCredit, key, meta);
     }
   }
 
@@ -265,7 +339,7 @@
     const image = new Image();
     image.decoding = "async";
     image.onload = () => showPhoto(key, meta, url);
-    image.onerror = () => { /* Preserve V3 fallback artwork. */ };
+    image.onerror = () => { console.warn("Terrinuum: unable to load photograph", url); /* Preserve V3 fallback artwork. */ };
     image.src = url;
   }
   loadPhoto("landscape");
