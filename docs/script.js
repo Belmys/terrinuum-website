@@ -398,3 +398,9 @@
     window.setTimeout(() => URL.revokeObjectURL(blobUrl), 1000);
   });
 })();
+
+(() => {
+  const s = document.createElement("script");
+  s.src = new URL("terrinuum-visuals.js", document.currentScript.src).href;
+  document.head.append(s);
+})();
